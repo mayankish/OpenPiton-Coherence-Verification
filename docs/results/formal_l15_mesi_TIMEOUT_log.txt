@@ -1,0 +1,26 @@
+SBY  7:00:20 [l15_mesi] Removing directory '/tmp/scratch2/formal_work/formal/l15_mesi'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/l15.tmp.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/l15.tmp.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/define.tmp.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/define.tmp.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/iop.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/iop.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/l2.tmp.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/l2.tmp.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/network_define.v' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/network_define.v'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/dmbr_define.v' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/dmbr_define.v'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/sys.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/sys.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/tlu.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/tlu.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/xst_defines.h' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/xst_defines.h'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/l15/rf_l15_mesi.v' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/rf_l15_mesi.v'.
+SBY  7:00:20 [l15_mesi] Copy '/tmp/scratch2/formal_work/formal/l15_mesi_properties.sv' to '/tmp/scratch2/formal_work/formal/l15_mesi/src/l15_mesi_properties.sv'.
+SBY  7:00:20 [l15_mesi] engine_0: smtbmc z3
+SBY  7:00:20 [l15_mesi] base: starting process "cd l15_mesi/src; yowasp-yosys -ql ../model/design.log ../model/design.ys"
+SBY  7:00:20 [l15_mesi] base: finished (returncode=0)
+SBY  7:00:20 [l15_mesi] prep: starting process "cd l15_mesi/model; yowasp-yosys -ql design_prep.log design_prep.ys"
+SBY  7:00:20 [l15_mesi] prep: finished (returncode=0)
+SBY  7:00:20 [l15_mesi] smt2: starting process "cd l15_mesi/model; yowasp-yosys -ql design_smt2.log design_smt2.ys"
+SBY  7:00:21 [l15_mesi] smt2: finished (returncode=0)
+SBY  7:00:21 [l15_mesi] engine_0: starting process "cd l15_mesi; yosys-smtbmc -s z3 --presat --noprogress -t 10  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY  7:00:21 [l15_mesi] engine_0: ##   0:00:00  Solver: z3
+SBY  7:00:21 [l15_mesi] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY  7:00:21 [l15_mesi] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY  7:00:21 [l15_mesi] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY ---- Keyboard interrupt or external termination signal ----
+SBY  7:01:03 [l15_mesi] engine_0: terminating process

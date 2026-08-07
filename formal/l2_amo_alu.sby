@@ -1,0 +1,22 @@
+[options]
+mode bmc
+depth 2
+
+[engines]
+smtbmc z3
+
+[script]
+read_verilog -sv define.tmp.h l2.tmp.h l2_amo_alu.v l2_amo_alu_properties.sv
+prep -top l2_amo_alu_formal_top
+
+[files]
+../platform/generated/include/l2.tmp.h
+../platform/generated/include/define.tmp.h
+../platform/generated/include/iop.h
+../platform/generated/include/network_define.v
+../platform/generated/include/dmbr_define.v
+../platform/generated/include/sys.h
+../platform/generated/include/tlu.h
+../platform/generated/include/xst_defines.h
+../platform/generated/l2/l2_amo_alu.v
+l2_amo_alu_properties.sv

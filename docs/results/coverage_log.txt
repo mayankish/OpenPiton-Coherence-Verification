@@ -1,0 +1,16 @@
+=== Coverage run ===
+Total distinct (before, op, after) transitions exercised: 11
+   ('E', 'STORE', 'M')
+   ('I', 'AMO', 'M')
+   ('I', 'LOAD', 'E')
+   ('I', 'STORE', 'M')
+   ('M', 'AMO', 'M')
+   ('M', 'LOAD', 'M')
+   ('M', 'LOAD', 'S')
+   ('M', 'STORE', 'M')
+   ('S', 'AMO', 'M')
+   ('S', 'LOAD', 'S')
+   ('S', 'STORE', 'M')
+Coherence invariant violations during stress: 0
+(state,op) pairs exercised: 10 / 12
+Missing (state,op) pairs: [('E', 'LOAD'), ('E', 'AMO')]

@@ -1,0 +1,32 @@
+SBY  7:03:35 [l2_amo_alu] Removing directory '/tmp/scratch2/formal_work/formal/l2_amo_alu'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/l2.tmp.h' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/l2.tmp.h'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/define.tmp.h' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/define.tmp.h'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/iop.h' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/iop.h'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/network_define.v' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/network_define.v'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/dmbr_define.v' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/dmbr_define.v'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/sys.h' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/sys.h'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/tlu.h' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/tlu.h'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/include/xst_defines.h' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/xst_defines.h'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/../platform/generated/l2/l2_amo_alu.v' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/l2_amo_alu.v'.
+SBY  7:03:35 [l2_amo_alu] Copy '/tmp/scratch2/formal_work/formal/l2_amo_alu_properties.sv' to '/tmp/scratch2/formal_work/formal/l2_amo_alu/src/l2_amo_alu_properties.sv'.
+SBY  7:03:35 [l2_amo_alu] engine_0: smtbmc z3
+SBY  7:03:35 [l2_amo_alu] base: starting process "cd l2_amo_alu/src; yowasp-yosys -ql ../model/design.log ../model/design.ys"
+SBY  7:03:35 [l2_amo_alu] base: finished (returncode=0)
+SBY  7:03:35 [l2_amo_alu] prep: starting process "cd l2_amo_alu/model; yowasp-yosys -ql design_prep.log design_prep.ys"
+SBY  7:03:35 [l2_amo_alu] prep: finished (returncode=0)
+SBY  7:03:35 [l2_amo_alu] smt2: starting process "cd l2_amo_alu/model; yowasp-yosys -ql design_smt2.log design_smt2.ys"
+SBY  7:03:36 [l2_amo_alu] smt2: finished (returncode=0)
+SBY  7:03:36 [l2_amo_alu] engine_0: starting process "cd l2_amo_alu; yosys-smtbmc -s z3 --presat --noprogress -t 2  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY  7:03:36 [l2_amo_alu] engine_0: ##   0:00:00  Solver: z3
+SBY  7:03:36 [l2_amo_alu] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY  7:03:36 [l2_amo_alu] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY  7:03:36 [l2_amo_alu] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY  7:03:36 [l2_amo_alu] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY  7:03:37 [l2_amo_alu] engine_0: ##   0:00:01  Status: passed
+SBY  7:03:37 [l2_amo_alu] engine_0: finished (returncode=0)
+SBY  7:03:37 [l2_amo_alu] engine_0: Status returned by engine: pass
+SBY  7:03:37 [l2_amo_alu] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  7:03:37 [l2_amo_alu] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  7:03:37 [l2_amo_alu] summary: engine_0 (smtbmc z3) returned pass
+SBY  7:03:37 [l2_amo_alu] summary: engine_0 did not produce any traces
+SBY  7:03:37 [l2_amo_alu] DONE (PASS, rc=0)

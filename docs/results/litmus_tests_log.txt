@@ -1,0 +1,27 @@
+--- MP ---
+=== Message Passing litmus test ===
+   ('STORE', 0, 256, 'M', 1)
+   ('STORE', 0, 512, 'M', 1)
+   ('LOAD', 1, 512, 'S', 1)
+   ('LOAD', 1, 256, 'S', 1)
+r1 (FLAG) = 1, r2 (DATA) = 1
+PASS: forbidden outcome (r1==1,r2==0) not observed
+--- SB ---
+=== Store Buffering litmus test (checked against SC, see header) ===
+   ('STORE', 0, 768, 'M', 1)
+   ('LOAD', 0, 1024, 'E', 0)
+   ('STORE', 1, 1024, 'M', 1)
+   ('LOAD', 1, 768, 'S', 1)
+r1 (Y) = 0, r2 (X) = 1
+PASS (under SC): not both stale
+--- WW ---
+=== Write-Write race litmus test ===
+   ('STORE', 0, 1280, 'M', 170)
+   ('STORE', 1, 1280, 'M', 187)
+   ('LOAD', 0, 1280, 'S', 187)
+order=0: final value = 0xbb
+   ('STORE', 1, 1280, 'M', 187)
+   ('STORE', 0, 1280, 'M', 170)
+   ('LOAD', 1, 1280, 'S', 170)
+order=1: final value = 0xaa
+PASS: final value always exactly one writer's value (no tearing), no dual-Modified ownership

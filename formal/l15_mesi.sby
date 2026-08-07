@@ -1,0 +1,23 @@
+[options]
+mode bmc
+depth 10
+
+[engines]
+smtbmc z3
+
+[script]
+read_verilog -sv l15.tmp.h rf_l15_mesi.v l15_mesi_properties.sv
+prep -top l15_mesi_formal_top
+
+[files]
+../platform/generated/include/l15.tmp.h
+../platform/generated/include/define.tmp.h
+../platform/generated/include/iop.h
+../platform/generated/include/l2.tmp.h
+../platform/generated/include/network_define.v
+../platform/generated/include/dmbr_define.v
+../platform/generated/include/sys.h
+../platform/generated/include/tlu.h
+../platform/generated/include/xst_defines.h
+../platform/generated/l15/rf_l15_mesi.v
+l15_mesi_properties.sv

@@ -1,0 +1,11 @@
+# SymbiYosys per-task output directories (created next to their .sby file)
+formal/l2_amo_alu/
+formal/l15_mesi/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor/OS cruft
+.DS_Store
+*.swp
